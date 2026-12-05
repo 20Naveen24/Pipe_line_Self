@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+gymnasium
+stable-baselines3
+pandas
+numpy
+scikit-learn
+joblib
+yfinance
+alpaca-py
